@@ -1,6 +1,7 @@
 //Importações de dependências
 // ignore_for_file: unused_import, unused_element, unused_local_variable, use_build_context_synchronously, sort_child_properties_last
 
+import 'package:finance_2026_2s/pages/dashboard_page.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'add_edit_page.dart';
@@ -367,6 +368,25 @@ class _FinancesPageState extends State<FinancesPage> {
                             ),
                           );
                         },
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    SizedBox(
+                      width: double.infinity,
+                      child: ElevatedButton.icon(
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const DashboardPage(),
+                            ),
+                          );
+                        },
+                        icon: const Icon(Icons.pie_chart),
+                        label: const Text('Ver gráficos'),
+                        style: ElevatedButton.styleFrom(
+                          padding: const EdgeInsets.all(16),
+                        ),
                       ),
                     ),
                   ],

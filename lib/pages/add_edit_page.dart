@@ -53,6 +53,7 @@ class _AddEditPageState extends State<AddEditPage> {
         title: Text(
           widget.docId != null ? 'Editar registro' : 'Adicionar registro',
         ),
+        centerTitle: true,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16),
